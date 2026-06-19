@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>SUBFROST · Articles — Design Mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap">
+<style>
+:root{
+  --canvas:#fbfcfe; --ink:#0a1628; --body:#37465d; --muted:#6b7a93; --hair:#e6ebf3;
+  --accent:#1a4d8f; --ice:#5b9cff; --nav:#0a1628; --surface:#ffffff; --cv:#11294a; --cv2:#1a3c66; --band:#eef3fb;
+}
+[data-theme="dark"]{
+  --canvas:#0a1628; --ink:#eaf2ff; --body:#aebdd6; --muted:#8194b0; --hair:#1d3050;
+  --accent:#7fb2ff; --ice:#5b9cff; --nav:#06101f; --surface:#0e2138; --cv:#16335a; --cv2:#1f4a82; --band:#0e2138;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--canvas);color:var(--body);font-family:Satoshi,-apple-system,"Segoe UI",sans-serif;transition:background .25s,color .25s}
+.disp{font-family:Fraunces,Georgia,serif;color:var(--ink);font-weight:600;letter-spacing:-.4px;line-height:1.08}
+.read{font-family:Newsreader,Georgia,serif}
+.eb{font-family:Newsreader,serif;font-size:13px;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent)}
+a{color:inherit;text-decoration:none}
+
+/* doc chrome */
+.docbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:12px 22px;background:var(--nav);color:#dce6f5;border-bottom:1px solid rgba(91,156,255,.25)}
+.docbar b{font-family:Newsreader,serif;letter-spacing:5px;font-weight:500;color:#fff}
+.seg{display:inline-flex;border:1px solid rgba(255,255,255,.25);border-radius:999px;overflow:hidden}
+.seg button{background:transparent;color:#cdd8ec;border:0;padding:7px 16px;font-size:13px;cursor:pointer}
+.seg button.on{background:#fff;color:#0a1628}
+.label{max-width:1120px;margin:54px auto 14px;padding:0 28px}
+.label .k{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}
+.label h2{font-family:Fraunces,serif;color:var(--ink);font-weight:600;font-size:24px;margin:6px 0 0}
+
+/* browser frame */
+.frame{max-width:1120px;margin:0 auto;border:1px solid var(--hair);border-radius:16px;overflow:hidden;background:var(--canvas);box-shadow:0 20px 60px rgba(10,22,40,.10)}
+.chrome{height:42px;background:var(--nav);display:flex;align-items:center;gap:8px;padding:0 18px}
+.dot{width:11px;height:11px;border-radius:50%}
+.url{margin-left:14px;background:rgba(255,255,255,.07);color:#8aa0c0;font-size:13px;padding:5px 16px;border-radius:8px}
+
+/* site nav */
+.nav{background:var(--nav);display:flex;align-items:center;justify-content:space-between;padding:18px 40px;border-bottom:1px solid rgba(91,156,255,.22)}
+.nav .wm{font-family:Newsreader,serif;color:#fff;font-weight:500;letter-spacing:5px;font-size:20px}
+.nav .links{display:flex;align-items:center;gap:28px;color:#c2cee2;font-size:15px}
+.nav .links .pill{border:1px solid rgba(91,156,255,.5);color:#9cc2ff;padding:8px 18px;border-radius:999px}
+.prog{height:4px;background:var(--ice);width:34%}
+
+.wrap{max-width:720px;margin:0 auto;padding:56px 24px 64px}
+.cover{border-radius:14px;background:var(--cv);position:relative;overflow:hidden}
+.cover .a{position:absolute;left:0;bottom:0;width:52%;height:80%;background:var(--cv2);clip-path:polygon(0 100%,100% 100%,0 0)}
+.cover .b{position:absolute;left:0;bottom:0;width:30%;height:46%;background:var(--accent);clip-path:polygon(0 100%,100% 100%,0 0)}
+.cover .mk{position:absolute;right:22px;top:18px;font-family:Fraunces,serif;color:var(--ice);letter-spacing:2px}
+.byline{display:flex;align-items:center;gap:13px}
+.av{border-radius:50%;background:var(--accent);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:500}
+.cap::first-letter{font-family:Fraunces,serif;font-weight:600;float:left;font-size:76px;line-height:58px;padding:6px 12px 0 0;color:var(--accent)}
+blockquote{margin:28px 0;padding:4px 0 4px 22px;border-left:4px solid var(--accent);font-family:Newsreader,serif;font-style:italic;color:var(--ink)}
+.card{display:flex;flex-direction:column;border:1px solid var(--hair);border-radius:14px;overflow:hidden;background:var(--surface)}
+.card .ph{height:150px;background:var(--cv);position:relative}
+.card .ph i{position:absolute;left:0;bottom:0;width:42%;height:72%;background:var(--accent);clip-path:polygon(0 100%,100% 100%,0 0)}
+.grid3{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding:0 28px}
+.band{background:var(--band);border-bottom:1px solid var(--hair)}
+@media(max-width:760px){
+  .nav{padding:14px 18px} .nav .links{display:none}
+  .grid3{grid-template-columns:1fr;gap:22px}
+  .lead{grid-template-columns:1fr !important}
+  .disp.h1{font-size:34px !important}
+}
+</style>
+</head>
+<body>
+<div class="docbar">
+  <b>SUBFROST</b>
+  <span style="font-size:13px;color:#9fb0cc">Articles — design mockup</span>
+  <span class="seg"><button id="tL" class="on" onclick="setT('light')">Light</button><button id="tD" onclick="setT('dark')">Dark</button></span>
+</div>
+
+<!-- 1. READING -->
+<div class="label"><div class="k">01 — Reading page</div><h2>subfrost.io/articles/[slug]</h2></div>
+<div class="frame">
+  <div class="chrome"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="url">subfrost.io/articles/the-thaw</span></div>
+  <div class="nav"><span class="wm">SUBFROST</span><span class="links"><a style="color:#fff">Articles</a><a>Research</a><a>Protocol</a><a>Docs</a><a class="pill">Subscribe</a></span></div>
+  <div class="prog"></div>
+  <div class="wrap">
+    <div class="eb" style="margin-bottom:14px">Research</div>
+    <h1 class="disp h1" style="font-size:52px;margin:0 0 18px">The thaw: how frBTC settles trust on Bitcoin</h1>
+    <p class="read" style="font-size:21px;line-height:1.5;color:var(--muted);margin:0 0 28px">A look at how SUBFROST wraps native BTC into frBTC without ever handing custody to a bridge.</p>
+    <div class="byline" style="padding-bottom:24px;border-bottom:1px solid var(--hair)">
+      <span class="av" style="width:48px;height:48px;font-size:18px">A</span>
+      <div style="line-height:1.4"><div style="font-size:16px;font-weight:500;color:var(--ink)">Ashik</div><div style="font-size:14px;color:var(--muted)">Jun 19, 2026 · 6 min read</div></div>
+    </div>
+    <div class="cover" style="height:330px;margin:30px 0"><span class="a"></span><span class="b"></span><span class="mk" style="font-size:20px">frBTC</span></div>
+    <p class="read cap" style="font-size:20px;line-height:1.78;color:var(--body);margin:0 0 22px">Bitcoin was built to be cold — final, unforgiving, slow to change. SUBFROST works with that grain instead of against it, treating settlement as a feature of the freeze rather than a problem to thaw around. Native BTC becomes frBTC through a verifiable wrap, and nothing about that wrap asks you to trust a custodian.</p>
+    <blockquote style="font-size:26px;line-height:1.45">“Trust shouldn't melt the moment it leaves the chain.”</blockquote>
+    <p class="read" style="font-size:20px;line-height:1.78;color:var(--body);margin:0 0 22px">Every unwrap returns to L1 unaided, so the result reads less like a sidechain and more like a <span style="color:var(--accent)">cold-storage primitive</span> with a yield surface layered cleanly on top.</p>
+    <div style="margin-top:28px;padding:18px;border:1px solid var(--hair);border-radius:14px;display:flex;gap:14px;align-items:flex-start">
+      <span class="av" style="width:48px;height:48px;font-size:18px;flex:0 0 auto">A</span>
+      <div><div style="font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)">Written by</div><div class="read" style="font-size:18px;font-weight:500;color:var(--ink)">Ashik</div><div style="font-size:14px;color:var(--muted);margin-top:2px">Protocol research at SUBFROST. Writing on Bitcoin-native settlement.</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- 2. FEED -->
+<div class="label"><div class="k">02 — Articles feed</div><h2>subfrost.io/articles</h2></div>
+<div class="frame">
+  <div class="chrome"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="url">subfrost.io/articles</span></div>
+  <div class="nav"><span class="wm">SUBFROST</span><span class="links"><a style="color:#fff">Articles</a><a>Research</a><a>Protocol</a><a>Docs</a><a class="pill">Subscribe</a></span></div>
+  <div style="max-width:1120px;margin:0 auto;padding:48px 28px 56px">
+    <h1 class="disp" style="font-size:56px;margin:0 0 10px">Articles</h1>
+    <p class="read" style="font-size:21px;color:var(--muted);margin:0 0 40px">Research, releases, and field notes from SUBFROST.</p>
+    <div class="lead" style="display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;padding-bottom:40px;border-bottom:1px solid var(--hair)">
+      <div class="cover" style="height:320px"><span class="a"></span><span class="b"></span><span class="mk" style="font-size:20px">frBTC</span></div>
+      <div>
+        <div class="eb" style="margin-bottom:12px">Research · Featured</div>
+        <h2 class="disp" style="font-size:38px;margin:0 0 14px">The thaw: how frBTC settles trust on Bitcoin</h2>
+        <p class="read" style="font-size:18px;color:var(--muted);line-height:1.5;margin:0 0 20px">SUBFROST wraps native BTC into frBTC without ever handing custody to a bridge. Here's the settlement model.</p>
+        <div class="byline"><span class="av" style="width:40px;height:40px;font-size:16px">A</span><div style="font-size:14px"><span style="color:var(--ink);font-weight:500">Ashik</span><span style="color:var(--muted)"> · Jun 19 · 6 min</span></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="grid3" id="feedGrid" style="padding-bottom:56px"></div>
+</div>
+
+<!-- 3. AUTHOR -->
+<div class="label"><div class="k">03 — Author profile</div><h2>subfrost.io/authors/[id]</h2></div>
+<div class="frame" style="margin-bottom:70px">
+  <div class="chrome"><span class="dot" style="background:#ff5f57"></span><span class="dot" style="background:#febc2e"></span><span class="dot" style="background:#28c840"></span><span class="url">subfrost.io/authors/ashik</span></div>
+  <div class="nav"><span class="wm">SUBFROST</span><span class="links"><a>Articles</a><a>Research</a><a>Protocol</a><a>Docs</a><a class="pill">Subscribe</a></span></div>
+  <div class="band">
+    <div style="max-width:1120px;margin:0 auto;padding:50px 28px;display:flex;gap:32px;align-items:center;flex-wrap:wrap">
+      <span class="av" style="width:118px;height:118px;font-size:46px;box-shadow:0 0 0 4px var(--canvas),0 0 0 6px var(--ice)">A</span>
+      <div style="flex:1;min-width:280px">
+        <div class="eb" style="margin-bottom:8px">Author</div>
+        <h1 class="disp" style="font-size:44px;margin:0 0 8px">Ashik</h1>
+        <p class="read" style="font-size:19px;line-height:1.5;color:var(--body);margin:0 0 16px;max-width:620px">Protocol research at SUBFROST. Writing on Bitcoin-native settlement, frBTC, and designing with the chain's cold grain.</p>
+        <div style="display:flex;align-items:center;gap:22px;font-size:15px;color:var(--muted);flex-wrap:wrap">
+          <span style="color:var(--accent)">𝕏 @ashik</span><span><b style="color:var(--ink);font-weight:500">12</b> articles</span><span>Joined 2025</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="max-width:1120px;margin:0 auto;padding:40px 28px 12px"><h2 class="disp" style="font-size:24px;margin:0">Articles by Ashik</h2></div>
+  <div class="grid3" id="authorGrid" style="padding-bottom:56px"></div>
+</div>
+
+<script>
+function setT(t){document.documentElement.dataset.theme=t;document.getElementById('tL').classList.toggle('on',t==='light');document.getElementById('tD').classList.toggle('on',t==='dark');}
+var data=[
+ ["Protocol","Reserves, proven: the SUBFROST attestation feed","How anyone can verify the BTC backing frBTC in real time.","Gabe","5 min"],
+ ["Research","Cold yield: where frBTC returns actually come from","A plain-language tour of the yield surface and its risks.","RWP","7 min"],
+ ["Releases","Shifter v2 and the road to instant unwraps","What changed under the hood and why it matters for L1.","Ashik","4 min"],
+ ["Bitcoin","Why settlement wants to be boring","On finality, patience, and designing with Bitcoin's grain.","Gabe","6 min"],
+ ["frBTC","A field guide to wrapping and unwrapping","Step by step, with the edge cases nobody mentions.","RWP","8 min"],
+ ["Research","Liquidity that doesn't leave the chain","Designing AMMs that respect self-custody.","Ashik","5 min"]
+];
+function card(c){return '<a class="card"><div class="ph"><i></i></div><div style="padding:18px 20px 22px;display:flex;flex-direction:column;flex:1">'+
+ '<div class="eb" style="margin-bottom:9px">'+c[0]+'</div>'+
+ '<h3 class="disp" style="font-size:21px;line-height:1.18;margin:0 0 10px">'+c[1]+'</h3>'+
+ '<p class="read" style="font-size:15px;color:var(--muted);line-height:1.5;margin:0 0 16px;flex:1">'+c[2]+'</p>'+
+ '<div class="byline"><span class="av" style="width:28px;height:28px;font-size:12px">'+c[3][0]+'</span><div style="font-size:13px;color:var(--muted)"><span style="color:var(--ink);font-weight:500">'+c[3]+'</span> · '+c[4]+'</div></div>'+
+ '</div></a>';}
+document.getElementById('feedGrid').innerHTML=data.map(card).join('');
+document.getElementById('authorGrid').innerHTML=data.slice(0,6).map(card).join('');
+</script>
+</body>
+</html>
